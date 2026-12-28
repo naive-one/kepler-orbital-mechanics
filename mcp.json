@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kepler-orbital-mechanics": {
+      "command": "node",
+      "args": [
+        "mcp-server.mjs"
+      ]
+    }
+  }
+}

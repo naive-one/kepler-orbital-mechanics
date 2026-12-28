@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kepler Orbital Mechanics Reference | Velocity-Verlet N-Body &amp; KeplerWell</title>
+  <meta name="description" content="Open-source Newtonian N-body symplectic integration reference, Keplerian orbital formulas, Roche tidal disruption limits, and interactive 3D browser simulations by KeplerWell." />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.65; color: #0f172a; background: #f8fafc; }
+    h1, h2 { color: #020617; }
+    a { color: #0369a1; }
+    code, pre { background: #e2e8f0; border-radius: 6px; padding: 0.15rem 0.4rem; font-size: 0.92rem; }
+    pre { padding: 1rem; overflow-x: auto; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 1rem 1.1rem; }
+  </style>
+</head>
+<body>
+  <h1>Kepler Orbital Mechanics &amp; Symplectic N-Body Reference</h1>
+  <p>Open-source Go library, Node.js CLI, and stdio MCP toolkit built alongside <a href="https://gravity-simulator.com/">KeplerWell Gravity Simulator</a>—a pure-browser 60fps 3D WebGL2 &amp; Velocity-Verlet orbital sandbox.</p>
+
+  <h2>Why Symplectic Velocity-Verlet Matters for Real-Time N-Body Gravity</h2>
+  <p>Standard explicit Euler integration injects artificial secular energy drift into elliptical orbits, causing planets to spiral outward after only a few revolutions. Velocity-Verlet splits each step into position drift, force re-evaluation with Plummer softening (<code>r^2 + eps^2</code>), and half-step velocity kicks so total mechanical energy oscillates boundedly over thousands of orbits.</p>
+
+  <h2>Interactive 3D Physics Labs on KeplerWell</h2>
+  <div class="grid">
+    <div class="card"><strong><a href="https://gravity-simulator.com/">Gravity Simulator Sandbox</a></strong><p>Drag-to-slingshot launcher with 150-step Keplerian trajectory preview arcs and momentum-balanced presets.</p></div>
+    <div class="card"><strong><a href="https://gravity-simulator.com/black-hole-simulator">Black Hole Simulator</a></strong><p>Schwarzschild/Kerr gravitational lensing, Doppler-beamed accretion disk, and Roche-limit tidal shredding.</p></div>
+    <div class="card"><strong><a href="https://gravity-simulator.com/solar-system-simulator">Solar System Simulator</a></strong><p>Scaled planetary orbits with live solar mass scaling and orbital perturbation tests.</p></div>
+    <div class="card"><strong><a href="https://gravity-simulator.com/asteroid-impact-simulator">Asteroid Impact Simulator</a></strong><p>Interactive velocity, diameter, density, and impact angle crater energy modeling.</p></div>
+    <div class="card"><strong><a href="https://gravity-simulator.com/orbit-simulator">Satellite &amp; Orbit Simulator</a></strong><p>Hohmann transfer maneuvers, circularization burns, and escape velocity experiments.</p></div>
+    <div class="card"><strong><a href="https://gravity-simulator.com/three-body-problem-simulator">Three-Body Problem Simulator</a></strong><p>Figure-8 choreography, Lagrange equilibrium points, and chaotic three-star presets.</p></div>
+    <div class="card"><strong><a href="https://gravity-simulator.com/spacetime-fabric-simulator">Spacetime Fabric Simulator</a></strong><p>Real-time deformable dual-layer gravitational potential well mesh.</p></div>
+    <div class="card"><strong><a href="https://gravity-simulator.com/orbital-mechanics-guide">Orbital Mechanics Engineering Guide</a></strong><p>Mathematical derivations of Kepler's three laws, vis-viva equation, and numerical integrators.</p></div>
+  </div>
+
+  <h2>Quick CLI Usage</h2>
+  <pre><code>node cli.mjs orbit 5.9722e24 6771000
+node cli.mjs hohmann 5.9722e24 6571000 42164000
+node cli.mjs horizon 10</code></pre>
+
+  <p>Also available as a daily gravitational slingshot puzzle at <a href="https://gravity-simulator.com/daily-orbit-challenge">KeplerWell Daily Orbit Challenge</a> and source repository at <a href="https://github.com/naive-one/kepler-orbital-mechanics">github.com/naive-one/kepler-orbital-mechanics</a>.</p>
+</body>
+</html>

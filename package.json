@@ -1,0 +1,11 @@
+{
+  "name": "kepler-orbital-mechanics",
+  "version": "0.1.0",
+  "description": "Zero-dependency Newtonian N-body Velocity-Verlet orbital mechanics CLI, Go library, and MCP server for KeplerWell.",
+  "type": "module",
+  "bin": {
+    "kepler-orbit": "./cli.mjs"
+  },
+  "homepage": "https://gravity-simulator.com/",
+  "license": "MIT"
+}

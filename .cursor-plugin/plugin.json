@@ -1,0 +1,6 @@
+{
+  "name": "kepler-orbital-mechanics",
+  "description": "Orbital velocity, Hohmann transfer delta-v, Roche tidal limit, and Schwarzschild black hole horizon MCP server for KeplerWell.",
+  "version": "0.1.0",
+  "homepage": "https://gravity-simulator.com/"
+}
