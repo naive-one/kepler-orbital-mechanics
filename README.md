@@ -46,3 +46,6 @@ Run `node mcp-server.mjs` or register `mcp.json` in any MCP-compatible client to
 MIT License — see [LICENSE](LICENSE).
 - Quick Reference (Telegraph): https://telegra.ph/Velocity-Verlet-N-Body-Integration-Roche-Limits--Orbital-Mechanics-Reference-12-28
 - Engineering Blog (Mataroa): https://keplerwell.mataroa.blog/blog/building-a-60fps-symplectic-velocity-verlet-n-body-gravity-simulator-in-webgl2/
+
+- Glama MCP listing: https://glama.ai/mcp/servers/naive-one/kepler-orbital-mechanics
+- Read the Docs: https://kepler-orbital-mechanics.readthedocs.io/en/latest/

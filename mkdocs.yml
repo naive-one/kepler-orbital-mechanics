@@ -1,0 +1,11 @@
+site_name: KeplerWell Orbital Mechanics Reference
+site_description: Zero-dependency Velocity-Verlet N-body integration, Hohmann transfer delta-v, Roche limits, and escape velocity formulas for KeplerWell.
+site_url: https://kepler-orbital-mechanics.readthedocs.io/en/latest/
+repo_url: https://github.com/naive-one/kepler-orbital-mechanics
+docs_dir: rtd-docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Symplectic Velocity-Verlet & Roche Limits: symplectic-verlet-and-roche.md
+  - Hohmann Transfers & Three-Body Orbits: transfers-and-three-body.md
