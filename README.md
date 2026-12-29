@@ -49,3 +49,5 @@ MIT License — see [LICENSE](LICENSE).
 
 - Glama MCP listing: https://glama.ai/mcp/servers/naive-one/kepler-orbital-mechanics
 - Read the Docs: https://kepler-orbital-mechanics.readthedocs.io/en/latest/
+- Blogger engineering notes: https://keplerwell.blogspot.com/2026/12/symplectic-velocity-verlet-n-body.html
+- Website Launches record: https://websitelaunches.com/site/gravity-simulator.com
